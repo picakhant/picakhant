@@ -2,18 +2,18 @@
 
 <!--
   BANNER
-  Drop your artwork at assets/warrior-banner.svg (overwrite the placeholder)
-  or place assets/warrior-banner.png and change the src below.
-  Recommended: 1200 x 360 px, any 10:3 ratio works.
+  Artwork lives at assets/warrior-banner.svg (1200 x 360).
+  Bump the ?v= query on the img below after changing the artwork
+  to bypass GitHub's image cache.
 -->
 
-<img src="./assets/warrior-banner.svg" alt="A lone warrior before the mountains at dusk" width="100%" />
+<img src="./assets/warrior-banner.svg?v=dragon-1" alt="A lone warrior facing a fire-breathing dragon in dark mountains" width="100%" />
 
 <h1>Aster Julian Ray</h1>
 
-<p><em>“The night is long and the road is cold — but the blade remembers the dawn.”</em></p>
+<p><em>“Forged in dragon fire, tempered by the long night — the blade remembers the dawn.”</em></p>
 
-<p><sub>WANDERER OF THE STACK &nbsp;·&nbsp; BUILDER OF QUIET THINGS &nbsp;·&nbsp; KEEPER OF THE FLAME</sub></p>
+<p><sub>WANDERER OF THE STACK &nbsp;·&nbsp; FORGED IN DRAGON FIRE &nbsp;·&nbsp; KEEPER OF THE FLAME</sub></p>
 
 </div>
 
@@ -25,7 +25,7 @@ I walk the old roads of software — through forests of code, over mountains of
 half-finished ideas — in search of the clean line, the honest abstraction, and
 the work that outlives the night.
 
-> *Some roads are not lost. They are merely unwritten.*
+> *Some fires do not consume. They forge.*
 
 ## The Forge
 
@@ -43,5 +43,5 @@ the work that outlives the night.
 ---
 
 <div align="center">
-<sub>“The blade remembers the dawn.”</sub>
+<sub>“Forged in dragon fire. Bound to the dawn.”</sub>
 </div>
