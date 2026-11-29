@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-labelledby="nameTitle nameDesc">
+  <title id="nameTitle">Aster Julian Ray</title>
+  <desc id="nameDesc">The name Aster Julian Ray typed letter by letter on an ornate wooden nameplate with gold trim and green gems.</desc>
+
+  <defs>
+    <style>
+      .reveal {
+        animation: reveal 1.4s steps(24, end) 0.4s both;
+      }
+      @keyframes reveal {
+        from { width: 0; }
+        to { width: 556px; }
+      }
+      .caret {
+        animation: caretMove 1.4s steps(24, end) 0.4s both, blink 0.9s steps(1, end) 1.8s infinite;
+      }
+      @keyframes caretMove {
+        from { x: 322px; }
+        to { x: 878px; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .gem { animation: gemGlow 2.6s ease-in-out infinite; }
+      @keyframes gemGlow {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { animation: none; width: 556px; }
+        .caret { animation: none; x: 878px; opacity: 1; }
+        .gem { animation: none; opacity: 1; }
+      }
+    </style>
+
+    <clipPath id="typeClip">
+      <rect class="reveal" x="322" y="28" width="556" height="74"/>
+    </clipPath>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a2f18"/>
+      <stop offset="0.5" stop-color="#35200f"/>
+      <stop offset="1" stop-color="#1f1208"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9ecc0"/>
+      <stop offset="0.45" stop-color="#e6c472"/>
+      <stop offset="1" stop-color="#a8792e"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4dc95"/>
+      <stop offset="1" stop-color="#a8792e"/>
+    </linearGradient>
+    <radialGradient id="gemGreen" cx="0.4" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#9bffc4"/>
+      <stop offset="0.5" stop-color="#2bbf68"/>
+      <stop offset="1" stop-color="#0d5c2f"/>
+    </radialGradient>
+    <radialGradient id="gemHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#57e39a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#57e39a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g class="gem">
+    <circle cx="248" cy="64" r="30" fill="url(#gemHalo)"/>
+    <path d="M248 44 L266 64 L248 84 L230 64 Z" fill="url(#gemGreen)" stroke="#0d5c2f" stroke-width="1.5"/>
+    <path d="M248 44 L248 84 M230 64 L266 64" stroke="#d6ffe6" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+  <g class="gem" style="animation-delay:-1.3s">
+    <circle cx="952" cy="64" r="30" fill="url(#gemHalo)"/>
+    <path d="M952 44 L970 64 L952 84 L934 64 Z" fill="url(#gemGreen)" stroke="#0d5c2f" stroke-width="1.5"/>
+    <path d="M952 44 L952 84 M934 64 L970 64" stroke="#d6ffe6" stroke-opacity="0.45" stroke-width="1"/>
+  </g>
+
+  <path d="M262 64 L278 64 M938 64 L922 64" stroke="url(#goldRim)" stroke-width="3" stroke-linecap="round"/>
+
+  <rect x="278" y="18" width="644" height="92" rx="12" fill="url(#wood)" stroke="url(#goldRim)" stroke-width="3"/>
+  <rect x="286" y="26" width="628" height="76" rx="8" fill="none" stroke="#d9b45a" stroke-opacity="0.35" stroke-width="1.2"/>
+  <path d="M296 44 H904 M296 84 H904" stroke="#000000" stroke-opacity="0.18" stroke-width="1"/>
+  <circle cx="296" cy="34" r="3.4" fill="url(#goldRim)"/>
+  <circle cx="904" cy="34" r="3.4" fill="url(#goldRim)"/>
+  <circle cx="296" cy="94" r="3.4" fill="url(#goldRim)"/>
+  <circle cx="904" cy="94" r="3.4" fill="url(#goldRim)"/>
+
+  <g clip-path="url(#typeClip)">
+    <text x="600" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="900" fill="url(#goldText)" letter-spacing="5">ASTER JULIAN RAY</text>
+  </g>
+  <rect class="caret" x="878" y="38" width="4" height="50" rx="1.5" fill="url(#goldRim)"/>
+</svg>

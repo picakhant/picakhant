@@ -2,18 +2,17 @@
 
 <!--
   BANNER
-  Artwork lives at assets/warrior-banner.svg (1200 x 360).
-  Bump the ?v= query on the img below after changing the artwork
-  to bypass GitHub's image cache.
+  Animated Stick War Legacy artwork lives in assets/.
+  Bump the ?v= query on each image after changing it to bypass GitHub's cache.
 -->
 
-<img src="./assets/warrior-banner.svg?v=dragon-1" alt="A lone warrior facing a fire-breathing dragon in dark mountains" width="100%" />
+<img src="./assets/stickwar-banner.svg?v=stickwar-1" alt="A Stick War archer firing arrows at glowing green action buttons" width="100%" />
 
-<h1>Aster Julian Ray</h1>
+<img src="./assets/name-typing.svg?v=stickwar-1" alt="Aster Julian Ray" width="100%" />
 
-<p><em>“Forged in dragon fire, tempered by the long night — the blade remembers the dawn.”</em></p>
+<p><em>“Every empire begins with a single miner — and every legend with a single shot.”</em></p>
 
-<p><sub>WANDERER OF THE STACK &nbsp;·&nbsp; FORGED IN DRAGON FIRE &nbsp;·&nbsp; KEEPER OF THE FLAME</sub></p>
+<p><sub>WANDERER OF THE STACK &nbsp;·&nbsp; ARCHIDON AT HEART &nbsp;·&nbsp; KEEPER OF THE FLAME</sub></p>
 
 </div>
 
@@ -25,23 +24,26 @@ I walk the old roads of software — through forests of code, over mountains of
 half-finished ideas — in search of the clean line, the honest abstraction, and
 the work that outlives the night.
 
-> *Some fires do not consume. They forge.*
+> *Every empire starts with one miner and one impossible idea.*
 
-## The Forge
+## The Spellbook
 
-- **Steel** — TypeScript, Python, and the tools that keep their edge
-- **Shield** — interfaces that hold when the pressure comes
-- **Ember** — automation, experiments, and the occasional impossible idea
+My craft, cast as spells — measured by the languages of my public repositories.
 
-## Hall of Relics
+<img src="./assets/language-spells.svg?v=stickwar-1" alt="Language usage shown as Stick War Legacy spell cards: Jupyter Notebook, JavaScript, TypeScript, Python, and Shell" width="100%" />
 
-| Relic | Where it rests |
-| :--- | :--- |
-| Portfolio | [aster-dev.vercel.app](https://aster-dev.vercel.app) |
-| Code & chronicles | [github.com/picakhant](https://github.com/picakhant) |
+## Quest Board
+
+<div align="center">
+
+<a href="https://aster-dev.vercel.app"><img src="./assets/btn-portfolio.svg?v=stickwar-1" alt="Portfolio — enter the keep" height="60" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/picakhant"><img src="./assets/btn-github.svg?v=stickwar-1" alt="GitHub — view the chronicles" height="60" /></a>
+
+</div>
 
 ---
 
 <div align="center">
-<sub>“Forged in dragon fire. Bound to the dawn.”</sub>
+<sub>“The order stands. The archer never misses twice.”</sub>
 </div>
